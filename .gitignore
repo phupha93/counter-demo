@@ -148,3 +148,4 @@ Dockerfile*                 # Dockerfile variations
 *.bak                  # Backup files from editors or tools
 *.swp                  # Swap files from editors
 *.swo                  # Swap files from editors
+.dart_tool/
